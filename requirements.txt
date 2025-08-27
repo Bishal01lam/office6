@@ -1,0 +1,23 @@
+Flask==2.3.2
+openai==1.14.3
+python-dotenv==1.0.1
+
+# Core dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Document parsing
+pdf2image
+huggingface_hub
+gradio
+lmdeploy
+
+# Optional: Speed up transformers
+flash-attn
+
+# Optional: general utilities
+numpy
+opencv-python
+pyyaml
+pillow
